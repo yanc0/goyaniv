@@ -79,8 +79,14 @@ func (d Deck) IsMultiple() bool {
 	if d.Len() < 2 {
 		return false
 	}
+	if d[0] == nil {
+		return false
+	}
 	value := d[0].Value
 	for _, card := range d {
+		if card == nil {
+			return false
+		}
 		if card.Value != value {
 			return false
 		}
