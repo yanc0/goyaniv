@@ -1,3 +1,5 @@
+
+
 # Goyaniv
 Online, multiplayer, Yaniv card game
 
@@ -27,7 +29,7 @@ docker run -p 5000:5000 yanc0/goyaniv:latest
 }
 ```
 ### Put
-Takecard to 0 to take from middledeck
+Set takecard to 0 to take from middledeck
 ```
 {
     "name":"put",
